@@ -28,7 +28,7 @@ jobs:
           xcode-version: ${{ env.XCODE_VERSION }}
       - uses: ./.github/actions/configure_swift_for_linux
         if: ${{ startsWith(matrix.runner, 'ubuntu') }}
-      - uses: cgrindel/gha_set_up_bazel@a78e5268dbe8598f9b279e13050e27f0b2f83835 # v2.0.27
+      - uses: cgrindel/gha_set_up_bazel@ca0e9b9d510cf2a4a9dfe3e82a458c0f94c335c8 # v2.0.28
         with:
           # Nested Bazel in integration tests inherits ~/.bazelrc, but child
           # workspaces don't define a ci config. Write it to local.bazelrc
@@ -63,7 +63,7 @@ jobs:
           xcode-version: ${{ env.XCODE_VERSION }}
       - uses: ./.github/actions/configure_swift_for_linux
         if: ${{ startsWith(matrix.runner, 'ubuntu') }}
-      - uses: cgrindel/gha_set_up_bazel@a78e5268dbe8598f9b279e13050e27f0b2f83835 # v2.0.27
+      - uses: cgrindel/gha_set_up_bazel@ca0e9b9d510cf2a4a9dfe3e82a458c0f94c335c8 # v2.0.28
         with:
           enable_ci_config: "false"
           repository_cache: "false"
