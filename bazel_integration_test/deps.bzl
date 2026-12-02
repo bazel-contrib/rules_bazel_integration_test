@@ -37,7 +37,7 @@ def bazel_integration_test_rules_dependencies():
     maybe(
         http_archive,
         name = "rules_python",
-        sha256 = "6ac6321759cd99349bfc3971204324066ee772c6a53005bdd8f821d12171cca0",
-        strip_prefix = "rules_python-2.5.1",
-        url = "https://github.com/bazelbuild/rules_python/archive/2.5.1.tar.gz",
+        sha256 = "3d4b86efe453411f2c72d3ab6c1027c2b4eb3161165f01f9b76f750c77bc1eed",
+        strip_prefix = "rules_python-2.5.2",
+        url = "https://github.com/bazelbuild/rules_python/archive/2.5.2.tar.gz",
     )
