@@ -41,8 +41,8 @@ swift_bazel_dependencies()
 
 http_archive(
     name = "build_bazel_rules_swift",
-    sha256 = "c196f513808f81dc9ead833d926984d20788b534f74fb37c66ad76295a2c7d9a",
-    url = "https://github.com/bazelbuild/rules_swift/releases/download/4.3.0/rules_swift.4.3.0.tar.gz",
+    sha256 = "f83dc7e3a0485ad8f04c69799450aa53cd5ce8b4891784891d10f4ffb9927a5d",
+    url = "https://github.com/bazelbuild/rules_swift/releases/download/4.4.0/rules_swift.4.4.0.tar.gz",
 )
 
 load("//:swift_deps.bzl", "swift_dependencies")
