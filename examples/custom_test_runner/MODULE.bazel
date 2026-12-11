@@ -19,7 +19,7 @@ bazel_dep(name = "bazel_skylib", version = "1.9.2")
 bazel_dep(name = "apple_support", version = "2.13.0")
 bazel_dep(
     name = "gazelle",
-    version = "0.54.0",
+    version = "0.55.0",
     repo_name = "bazel_gazelle",
 )
 bazel_dep(
