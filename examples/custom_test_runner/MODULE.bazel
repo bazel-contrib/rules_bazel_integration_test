@@ -32,6 +32,13 @@ bazel_dep(
     name = "swift_gazelle_plugin",
     version = "0.2.2",
 )
+bazel_dep(name = "rules_go", version = "0.60.0")
+
+# Register the Go SDK from the root module so that it wins over the older SDK
+# that cgrindel_bazel_starlib registers. Gazelle's tools need Go 1.26 or newer.
+# Gazelle 0.55.0 cannot read export data written by Go 1.27, so stay on 1.26.
+go_sdk = use_extension("@rules_go//go:extensions.bzl", "go_sdk")
+go_sdk.download(version = "1.26.0")
 
 apple_cc_configure = use_extension(
     "@apple_support//crosstool:setup.bzl",
