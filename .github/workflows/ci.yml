@@ -9,7 +9,7 @@ concurrency:
   group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
   cancel-in-progress: true
 env:
-  XCODE_VERSION: 26.3.0
+  XCODE_VERSION: '26.3'
 jobs:
   tidy_and_test_matrix:
     strategy:
